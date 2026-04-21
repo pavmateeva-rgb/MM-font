@@ -1,0 +1,6 @@
+@font-face {
+font-family: 'CaratW01-Light';
+  src: url('https://github.io') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
